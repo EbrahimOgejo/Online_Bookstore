@@ -1,0 +1,3 @@
+# DrawSQL Diagram
+
+1. Go to https://drawsql.app/teams/ebrahim-ogejo/diagrams/online-bookstore-database
