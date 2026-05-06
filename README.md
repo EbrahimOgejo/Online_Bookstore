@@ -19,4 +19,4 @@ This project demonstrates SQL relationships using SQLite.
 - Part 1 answers
 
 ## DrawSQL
-Use https://drawsql.app/ to create the database relationship diagram.
+(https://drawsql.app/teams/ebrahim-ogejo/diagrams/online-bookstore-database)
